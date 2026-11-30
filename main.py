@@ -60,4 +60,5 @@ ax[1, 0].invert_yaxis()
 
 
 plt.tight_layout()
+plt.savefig("Graph.png")
 plt.show()
