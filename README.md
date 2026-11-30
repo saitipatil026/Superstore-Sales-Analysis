@@ -14,7 +14,6 @@ The goal is to identify sales trends, profitable categories, loss-making product
 - Python
 - Pandas
 - Matplotlib
-- NumPy
 
 ## Analysis Performed
 
